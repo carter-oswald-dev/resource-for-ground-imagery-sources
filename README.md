@@ -11,6 +11,10 @@ Version 4: November 21 2026 9:15pm est reorganized into Current (still collectin
 
 Version 5: November 21 2026 9:20pm est added GridSat-GOES
 
+Version 6: November 30 2026 7:18pm est added SSEC Data Center inventory search
+
+Version 7: November 30 2026 7:19pm est added Both category (current and historical data together) and moved SSEC Data Center inventory search into it
+
 
 </details>
 
@@ -174,6 +178,70 @@ See EUMETSAT under Africa.
 [Canada National Air Photo Library](https://www.eodms-sgdot.nrcan-rncan.gc.ca/index-en.html) - federal air photos from the 1920s on
 [Western Libraries Air Photo Collection London ON](https://experience.arcgis.com/experience/ee8857ecdec04649a72af07c2dc200fe/page/Page/)
 [University of Waterloo Kitchener-Waterloo historical air photos (via Wayback Machine)](https://web.archive.org/web/*/lib.uwaterloo.ca/locations/umd/project/*) - site is offline. The tile pages (IM1.html, IM2.html...) and TIF/TFW files from 1930 and 1945 can still be recovered through the Wayback Machine
+
+## South America only
+
+## Africa only
+
+## Europe only
+
+## Asia only
+
+</details>
+
+# Both
+
+Sources that cover current and historical data together in one place, e.g. a single search across live and retired satellites.
+
+<details>
+<summary>Satellite Imagery</summary>
+
+## World wide
+
+## North America only
+
+## South America only
+
+## Africa only
+
+## Europe only
+
+## Asia only
+
+</details>
+
+<details>
+<summary>Weather Satellite Imagery</summary>
+
+## World wide
+
+[SSEC Data Center inventory search](https://inventory.ssec.wisc.edu/inventory/#search&start_time:1979-09-21%2000:00;end_time:1979-09-21%2023:59;) - search what SSEC actually holds for a given start/end date and time, across current and retired satellites. Example link is set to 21 Sept 1979; change the dates in the URL or the search form
+
+## North America only
+
+## South America only
+
+## Africa only
+
+## Europe only
+
+## Asia only
+
+</details>
+
+<details>
+<summary>Astronaut / Crewed Mission Photography</summary>
+
+## World wide
+
+</details>
+
+<details>
+<summary>Aerial Imagery</summary>
+
+## World wide
+
+## North America only
 
 ## South America only
 
